@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.env.*
+.venv/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+.idea/
+.vscode/
+Dockerfile.dSYM/
+**/__pycache__/
+**/.DS_Store
+data/
